@@ -1,0 +1,13 @@
+# Virtual Environment
+etl_venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Massive Raw Data Files (Keep your repo light)
+*.csv
+data/
+../data/
+
+# Local configs containing passwords
+config.py
+.env
